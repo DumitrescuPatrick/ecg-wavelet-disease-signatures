@@ -4,7 +4,7 @@ This repository contains Python source code for a study of intermediate-magnitud
 
 ## Download the code
 
-Download [ECG_Wavelet_Code_Only.zip](./ECG_Wavelet_Code_Only.zip) and unzip it to browse the 68 Python source files. The archive includes code for ECG preprocessing, wavelet reconstruction, feature extraction, model fitting, statistical comparisons, and testing.
+Browse the Python source files in the folder above, or select Code → Download ZIP to download the repository. The archive includes code for ECG preprocessing, wavelet reconstruction, feature extraction, model fitting, statistical comparisons, and testing.
 
 ## Primary comparison
 
